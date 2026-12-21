@@ -29,11 +29,12 @@
 body[data-ui=dawn]{--wall:#D9E5D0;--wall2:#E8DFC3;--wall3:#F1E8CC;--on-wall:#3E2B1F;--shadow:rgba(70,45,20,.28);--floor:#B88E60;--floor2:#9A724A}
 body[data-ui=night]{--status:#14162B;--wall:#0E1022;--wall2:#14162B;--wall3:#1C1F3B;--floor:#5A3A27;--floor2:#432A1B}
 *{box-sizing:border-box}
-html{background:var(--wall2)}
+html{background:var(--wall2);overscroll-behavior-y:none}
 body{margin:0;background:var(--wall2);color:var(--text);font-family:var(--font);font-size:17px;line-height:1.35;
   padding-block:0;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--status,#2C2A4F);z-index:60}
 html.noscroll,body.modal{overflow:hidden}
+body{overscroll-behavior-y:none}
 button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer;border:0;padding:0;background:none}
 :focus-visible{outline:3px dashed var(--brass);outline-offset:3px}
@@ -71,14 +72,14 @@ a{color:inherit}
 .c-white{--fill:#FFF9EA;--hi:#FFFFFF;--lo:#EADCB8}
 .c-night{--fill:#1E2040;--hi:#2C2F5C;--lo:#14152C}
 .c-tag{--fill:#E5DCF7;--hi:#F2ECFC;--lo:#C9BBE8}
-.app{position:relative;z-index:1;max-width:460px;margin:0 auto;min-height:100vh}
+.app{position:relative;z-index:1;max-width:460px;margin:0 auto;min-height:100vh;padding-top:env(safe-area-inset-top,0px)}
 .top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--wall);padding:10px 0 12px}
 .sign{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:6px 10px}
 .sign h1{margin:0;font-size:22px;line-height:1;font-weight:700;color:#FFF1D0;text-shadow:2px 2px 0 var(--ink)}
 .sign .sub{font-size:13px;color:#F5DDB0;margin-top:3px}
 .hb{min-width:40px;min-height:40px;display:grid;place-items:center;padding:0;flex:none}
 .hb:active{transform:translateY(3px)}
-main{position:relative;padding-bottom:98px;display:flex;flex-direction:column;gap:10px}
+main{position:relative;padding-bottom:calc(120px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:10px}
 .card{padding:14px;min-width:0}
 .eyebrow{display:flex;align-items:center;gap:8px;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:700;margin:0 0 10px}
 h2{font-size:22px;margin:0 0 4px;font-weight:700;line-height:1.15}
