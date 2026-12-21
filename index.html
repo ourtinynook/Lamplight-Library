@@ -29,12 +29,11 @@
 body[data-ui=dawn]{--wall:#D9E5D0;--wall2:#E8DFC3;--wall3:#F1E8CC;--on-wall:#3E2B1F;--shadow:rgba(70,45,20,.28);--floor:#B88E60;--floor2:#9A724A}
 body[data-ui=night]{--status:#14162B;--wall:#0E1022;--wall2:#14162B;--wall3:#1C1F3B;--floor:#5A3A27;--floor2:#432A1B}
 *{box-sizing:border-box}
-html{background:var(--wall2);overscroll-behavior-y:none}
+html{background:var(--wall2)}
 body{margin:0;background:var(--wall2);color:var(--text);font-family:var(--font);font-size:17px;line-height:1.35;
   padding-block:0;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--status,#2C2A4F);z-index:60}
 html.noscroll,body.modal{overflow:hidden}
-body{overscroll-behavior-y:none}
 button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer;border:0;padding:0;background:none}
 :focus-visible{outline:3px dashed var(--brass);outline-offset:3px}
